@@ -1,0 +1,17 @@
+class Solution {
+    public int[] recoverOrder(int[] order, int[] friends) {
+        int arr[]= new int[friends.length];
+        int i=0;
+        HashSet<Integer> set=new HashSet<>();
+        for(int num:friends){
+            set.add(num);
+        }
+        for(int nums:order){
+            if(set.contains(nums)){
+                arr[i++]=nums;
+
+            }
+        }
+        return arr;
+    }
+}
